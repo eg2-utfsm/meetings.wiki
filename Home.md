@@ -3,7 +3,7 @@
 
 <hr>
 
-**April 7 2015** <a href="https://indico.cern.ch/event/386305/" rel="noopener noreferrer" target="_blank"> Meeting link </a> No talks 
+**April 7 2015** <a href="https://indico.cern.ch/event/386305/" target="_blank"> Meeting link </a> No talks 
 
 <hr>
 
