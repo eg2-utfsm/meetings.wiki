@@ -39,19 +39,42 @@
 2. [Jorge Lopez](https://indico.cern.ch/event/396468/contributions/1835584/attachments/794832/1089509/2015-05-26_binning_in_multiplicity.pdf)
 3. [Rodrigo Mendez](https://indico.cern.ch/event/396468/contributions/1835585/attachments/794833/1089510/DeltaTCuts.pdf)
 4. Antonio Radic
-4.1. <a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089511/mass.pdf"> mass</a>
-4.2. <a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089512/phi.pdf">phi</a>
-4.3. <a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089514/pxb.pdf"> pxb </a>
-4.4 <a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089513/pxt.pdf"> pxt </a>
-4.5 <a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089515/vphot.pdf"> vphot </a>
+<a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089511/mass.pdf"> mass</a>
+<a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089512/phi.pdf">phi</a>
+<a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089514/pxb.pdf"> pxb </a>
+<a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089513/pxt.pdf"> pxt </a>
+<a href="https://indico.cern.ch/event/396468/contributions/1835587/attachments/794834/1089515/vphot.pdf"> vphot </a>
+[Emilio Andres Cortes Estay](https://indico.cern.ch/event/396468/contributions/1835588/attachments/794835/1089516/plots_v3.pdf)
+<hr>
 
+**June 2 2015** <a href="https://indico.cern.ch/event/398332/"> Meeting link </a>
+1. [Orlando Soto](https://indico.cern.ch/event/398332/contributions/1839163/attachments/798831/1094883/gamma_id.pdf)
+2. [Oscar Aravena Ortega](https://indico.cern.ch/event/398332/contributions/1839166/attachments/798832/1094884/Main_Presentation.pdf)
+3. [Antonio Radic](https://indico.cern.ch/event/398332/contributions/1839169/attachments/798833/1094885/energy.pdf)
+4. [Will Brooks](https://indico.cern.ch/event/398332/contributions/1839171/attachments/798834/1094887/Space-time_modeling_SIDIS.pdf)
 <hr>
-**April 21 2015** 
+
+**June 9 2015** <a href="https://indico.cern.ch/event/400734/"> Meeting link </a>
+1. [Jose Manuel Pena Sarabia](https://indico.cern.ch/event/400734/contributions/951224/attachments/802693/1100151/F.pdf)
+2. [Oscar Aravena Ortega](https://indico.cern.ch/event/400734/contributions/951227/attachments/802694/1100152/Main_Presentation.pdf)
 <hr>
-**April 21 2015** <a href=""> Meeting link </a>
+
+**June 16 2015** <a href="https://indico.cern.ch/event/402251/"> Meeting link </a>
+1. Orlando Soto <a href="https://indico.cern.ch/event/402251/contributions/960374/attachments/805898/1104431/electron_samp_frac.pdf"> electron cuts</a>
+<a href="https://indico.cern.ch/event/402251/contributions/960374/attachments/805898/1104432/gamma_id.pdf"> photon cuts</a>
+2. [Jose Manuel Pena Sarabia](https://indico.cern.ch/event/402251/contributions/960376/attachments/805899/1104433/T4.pdf)
+3. [Emilio Andres Cortes Estay](https://indico.cern.ch/event/402251/contributions/960379/attachments/805900/1104434/acceptance_final.pdf)
+4. <a href="https://indico.cern.ch/event/402251/contributions/960382/attachments/805901/1104435/HadronizationPapersMeeting.pdf"> Will Brooks </a>
 <hr>
-**April 21 2015** <a href=""> Meeting link </a>
+
+
+**June 23 2015** <a href=""> Meeting link </a>
 <hr>
+
+**June 30 2015** <a href=""> Meeting link </a>
+<hr>
+
+
 **April 21 2015** <a href=""> Meeting link </a>
 <hr>
 **April 21 2015** <a href=""> Meeting link </a>
