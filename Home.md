@@ -462,9 +462,7 @@ To be added
 
 **December 22, 2015** <a href="https://indico.cern.ch/event/472809/"> Meeting link </a>
 1. Jose Peña: 
-<br>
 1.a <a href="https://indico.cern.ch/event/472809/contributions/1983394/attachments/1207653/1760349/t4cutjlab.pdf">t4cutjlab</a>, 
-<br>
 1.b <a href="https://indico.cern.ch/event/472809/contributions/1983394/attachments/1207653/1760350/t4dist2f_1.pdf">t4dist2f</a>
 2. [Oscar Aravena Ortega](https://indico.cern.ch/event/472809/contributions/1983400/attachments/1207652/1760348/Main_Presentation.pdf)
 3. [Emilio Andres Cortes Estay](https://indico.cern.ch/event/472809/contributions/1983404/attachments/1207656/1760354/22-12-15.pdf)
