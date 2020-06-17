@@ -1,4 +1,4 @@
-# list of EG2 Meeting Since April 17 2015
+# List of EG2 Meetings Since April 17 2015
 
 ## 2020
 
