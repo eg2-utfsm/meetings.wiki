@@ -402,8 +402,8 @@
 **July 7, 2017** <a href="https://indico.cern.ch/event/652366/"> Meeting link </a>
 1.  Antonio Radic:
 1.a <a href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315848/cf_plus_minus.pdf">cf plus minus</a>, 
-1.b <a href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315849/pion_minus_Q12.pdf">pion minus Q12</a>, 
-1.c <a href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315854/Q_12_plus_minus.pdf"Q12 plus minus</a>, 
+1.b <a  href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315849/pion_minus_Q12.pdf">pion minus Q12</a>, 
+1.c <a  href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315854/Q_12_plus_minus.pdf"Q12 plus minus</a>, 
 1.d <a href="https://indico.cern.ch/event/652366/contributions/2655529/attachments/1490128/2315847/Q12_plus.pdf">Q12 plus</a>
 2.  [sebastian Moran](https://indico.cern.ch/event/652366/contributions/2655530/attachments/1490130/2315855/smoran.pdf)
 <hr>
