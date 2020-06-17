@@ -1,5 +1,6 @@
 # list of EG2 Meeting Since April 17 2015
 <hr>
+
 **April 7 2015** <a href="https://indico.cern.ch/event/386305/" target="_blank"> Meeting link </a> No talks 
 <hr>
 
@@ -20,16 +21,19 @@
 2. [Jorge Lopez](https://indico.cern.ch/event/390708/contributions/1824040/attachments/781859/1071941/multiplicity.pdf)
 3.[Oscar Aravena Ortega](https://indico.cern.ch/event/390708/contributions/1824042/attachments/781861/1071943/Main_Presentation.pdf)
 <hr>
+
 **May 5 2015** <a href="https://indico.cern.ch/event/392586/"> Meeting link </a> No talks
 <hr>
+
 **May 12 2015** <a href="https://indico.cern.ch/event/394171/"> Meeting link </a>
 1. <a href="https://indico.cern.ch/event/394171/contributions/942848/attachments/788962/1081470/Psttn.pdf"> Jose Manuel Pena Sarabia </a>
 2. <a href="https://indico.cern.ch/event/394171/contributions/942849/attachments/788963/1081471/Main_Presentation.pdf"> Oscar Aravena Ortega</a>
-
 <hr>
+
 **May 19 2015** <a href="https://indico.cern.ch/event/395611/"> Meeting link </a>
 1. [ Emilio Andres Cortes Estay](https://indico.cern.ch/event/395611/contributions/946779/attachments/792633/1086494/plots_19_5_15.pdf)
 <hr>
+
 **May 26 2015** <a href="https://indico.cern.ch/event/396468/"> Meeting link </a>
 1. [Jose Manuel Pena Sarabia](https://indico.cern.ch/event/396468/contributions/1835583/attachments/794831/1089507/unnamed.pdf)
 2. [Jorge Lopez](https://indico.cern.ch/event/396468/contributions/1835584/attachments/794832/1089509/2015-05-26_binning_in_multiplicity.pdf)
