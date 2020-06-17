@@ -451,6 +451,12 @@
 
 **January 17, 2017** <a href="https://indico.cern.ch/event/604989/"> Meeting link </a>
 1.  [Antonio Radic](https://indico.cern.ch/event/604989/contributions/2438905/attachments/1397354/2130796/two_pions.pdf)
+<hr>
+
+## 2016
+
+To be added
+<hr>
 
 ## 2015
 
@@ -545,15 +551,15 @@
 <hr>
 
 **September 8, 2015** <a href="https://indico.cern.ch/event/444126/"> Meeting link </a>
-1. No talks
+1. No uploaded talks
 <hr>
 
 **September 1, 2015** <a href="https://indico.cern.ch/event/442470/"> Meeting link </a>
-1. No talks
+1. No uploaded talks
 <hr>
 
 **August 25, 2015** <a href="https://indico.cern.ch/event/441128/"> Meeting link </a>
-1. No talks
+1. No uploaded talks
 <hr>
 
 **August 18, 2015** <a href="https://indico.cern.ch/event/439337/"> Meeting link </a>
@@ -658,7 +664,7 @@
 <hr>
 
 **May 5, 2015** <a href="https://indico.cern.ch/event/392586/"> Meeting link </a>
-1. No talks
+1. No uploaded talks
 <hr>
 
 **April 28, 2015** <a href="https://indico.cern.ch/event/390708/"> Meeting link </a>
@@ -680,6 +686,6 @@
 <hr>
 
 **April 7, 2015** <a href="https://indico.cern.ch/event/386305/" target="_blank"> Meeting link </a>
-1. No talks 
+1. No uploaded talks 
 <hr>
 <hr>
