@@ -595,7 +595,7 @@ To be added
 2. Antonio Radic: 
 2.a <a href="https://indico.cern.ch/event/434635/contributions/1080570/attachments/1129690/1614219/negatives_2.pdf"> Negatives 2</a>,
 2.b <a href="https://indico.cern.ch/event/434635/contributions/1080570/attachments/1129690/1614218/negatives.pdf"> Negatives </a>
-3. [Will Brook](https://indico.cern.ch/event/434635/contributions/1080572/attachments/1129680/1614204/WKB_HadMtg_e_id.pdf)
+3. [William Brooks](https://indico.cern.ch/event/434635/contributions/1080572/attachments/1129680/1614204/WKB_HadMtg_e_id.pdf)
 <hr>
 
 **July 14, 2015** <a href="https://indico.cern.ch/event/433102/"> Meeting link </a>
@@ -626,7 +626,7 @@ To be added
 1.b <a href="https://indico.cern.ch/event/402251/contributions/960374/attachments/805898/1104432/gamma_id.pdf"> photon cuts</a>
 2. [Jose Peña](https://indico.cern.ch/event/402251/contributions/960376/attachments/805899/1104433/T4.pdf)
 3. [Emilio Andres Cortes Estay](https://indico.cern.ch/event/402251/contributions/960379/attachments/805900/1104434/acceptance_final.pdf)
-4. <a href="https://indico.cern.ch/event/402251/contributions/960382/attachments/805901/1104435/HadronizationPapersMeeting.pdf"> Will Brooks </a>
+4. <a href="https://indico.cern.ch/event/402251/contributions/960382/attachments/805901/1104435/HadronizationPapersMeeting.pdf"> William Brooks </a>
 <hr>
 
 **June 9, 2015** <a href="https://indico.cern.ch/event/400734/"> Meeting link </a>
@@ -638,7 +638,7 @@ To be added
 1. [Orlando Soto](https://indico.cern.ch/event/398332/contributions/1839163/attachments/798831/1094883/gamma_id.pdf)
 2. [Oscar Aravena Ortega](https://indico.cern.ch/event/398332/contributions/1839166/attachments/798832/1094884/Main_Presentation.pdf)
 3. [Antonio Radic](https://indico.cern.ch/event/398332/contributions/1839169/attachments/798833/1094885/energy.pdf)
-4. [Will Brooks](https://indico.cern.ch/event/398332/contributions/1839171/attachments/798834/1094887/Space-time_modeling_SIDIS.pdf)
+4. [William Brooks](https://indico.cern.ch/event/398332/contributions/1839171/attachments/798834/1094887/Space-time_modeling_SIDIS.pdf)
 <hr>
 
 **May 26, 2015** <a href="https://indico.cern.ch/event/396468/"> Meeting link </a>
